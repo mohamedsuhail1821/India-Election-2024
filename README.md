@@ -1,11 +1,12 @@
-# India General Election 2024 Analysis Dashboard
+<img width="888" height="495" alt="Screenshot 2026-06-17 130917" src="https://github.com/user-attachments/assets/e6c6c324-4fda-4117-809b-52f391a05329" /># India General Election 2024 Analysis Dashboard
 
 ## Overview
 
 This project presents an interactive Power BI dashboard that analyzes the results of the India General Election 2024. The dashboard provides insights into election outcomes, state-wise political performance, constituency-level results, party seat distribution, and voter statistics.
 
 ## Dashboard
-<img width="852" height="471" alt="Screenshot 2026-06-17 131202" src="https://github.com/user-attachments/assets/bc9474eb-36ba-4a99-b091-271a60f994c4" />
+<img width="855" height="489" alt="Screenshot 2026-06-17 130950" src="https://github.com/user-attachments/assets/a64a6401-6bdb-484a-8eb0-c4a88a2a1645" />
+
 
 ## Key Features
 
