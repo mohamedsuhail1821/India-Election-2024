@@ -1,4 +1,5 @@
-<img width="888" height="495" alt="Screenshot 2026-06-17 130917" src="https://github.com/user-attachments/assets/e6c6c324-4fda-4117-809b-52f391a05329" /># India General Election 2024 Analysis Dashboard
+# India General Election 2024 Analysis Dashboard
+<img width="888" height="495" alt="Screenshot 2026-06-17 130917" src="https://github.com/user-attachments/assets/e6c6c324-4fda-4117-809b-52f391a05329" />
 
 ## Overview
 
